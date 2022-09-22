@@ -1,6 +1,6 @@
-Welcome to the greekblocklistproject wiki!
+Welcome to the Greek Blocklists Project Wiki.
 
-The goal of this project is to create dns blocklists to use with different firewalls.
+The goal of this project is to create dns blocklists to use with different firewalls for Greek Network Admininstrators.
 
 
 Current Categories:
